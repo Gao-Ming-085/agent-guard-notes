@@ -43,7 +43,7 @@ Lesson: when you write about a mechanism like this, **describe** it. Don't paste
 - **An empty log doesn't mean nobody came.** The doorman only writes down refusals, not the ones that passed. No record ≠ nothing happened.
 - **Being stopped at the door doesn't mean nobody's home.** Outside connections getting refused is *the design* (only the machine itself may connect), not a failure. To check whether things are running inside, ask from inside the machine.
 - **The key to the lock follows a file around.** If the lock reads its settings from a file, swapping that file silently changes the lock — while everything still looks healthy.
-- **Right now this door is protected only by "outsiders can't reach it," with no ID check.** That's a temporary trade-off, not something we'd keep — which is exactly why this document doesn't go into details.
+- **Some protection is temporary.** Any "good enough for now, we'll improve it later" trade-off should stay out of a public document — writing it down is publishing the weakness.
 
 ## In one sentence
 
