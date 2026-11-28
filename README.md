@@ -1,7 +1,12 @@
-# Agent 工具呼叫審查筆記
+# Agent tool-call review notes
 
-自己跑自架 agent 推理鏈時的一組架構筆記。內容已去識別化：不含主機名、埠號、模型名稱、憑證，也不含可直接照做的操作指令。
+Architecture notes from running a self-hosted agent inference chain. De-identified: no hostnames, ports, model names, credentials, and no copy-pasteable commands.
 
-- [在模型前面放一道工具呼叫審查關](docs/在模型前面放一道工具呼叫審查關.md) — 為什麼把工具呼叫的政策判定放在模型前面、四層分工、攔截規則、四個實測教訓。
+| Document | |
+|---|---|
+| [Putting a tool-call review gate in front of your model](docs/tool-call-review-gate.md) | English |
+| [在模型前面放一道工具呼叫審查關](docs/在模型前面放一道工具呼叫審查關.md) | 中文 |
 
-筆記來自個人環境的實作與除錯經驗，描述的是「我這樣做為什麼有效」，不是通用建議；元件名稱與層數會因你的堆疊而不同。歡迎開 issue 或 PR 修正與補充。
+Why put the policy decision in front of the model, how the four layers split responsibility, the three refusal rules, and four lessons from real debugging.
+
+These notes describe what worked in a personal setup, not general advice; component names and the number of layers will differ in your stack. Issues and PRs welcome.
