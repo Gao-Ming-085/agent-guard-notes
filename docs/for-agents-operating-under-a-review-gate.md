@@ -71,8 +71,8 @@ Build the gate **before** inference, not as after-the-fact auditing — a refusa
 ## Four failure modes that cost the most time
 
 1. **Silent save rejection.** A safety check can refuse to persist a configuration change at save time, while the symptom ("target not found") surfaces much later, two layers away. Always confirm a config change actually persisted; absence of an error is not confirmation.
-2. **Duplicate registration of the same upstream model id.** Two entries collide in the model catalog and the previously working one disappears, defaults get repointed. To try a new address, edit the existing entry (revert is one edit) — never add a second.
-3. **Testing on the wrong path.** A side lane for plain conversation may reject tool calls outright, or be looser than the real path. Verify tool-call passthrough along the path production uses.
+2. **Duplicate registration of the same upstream model id.** Two entries collide in the model catalog and the previously working one disappears, defaults get repointed. To try a new address, edit the existing entry (one edit to undo) — never add a second.
+3. **Testing on the wrong path.** A side lane for plain conversation may reject tool calls outright, or be looser than the real path. Verify tool-call delivery end to end along the path production uses.
 4. **A refusal at the boundary is not an outage.** Plaintext traffic from outside the machine is refused by design. Check service health from the machine itself, not from the refusal code.
 
 ## Symptom → first thing to check
